@@ -40,13 +40,28 @@ build_script:
         build | tee build.log | grep -E "error:|warning: .*deprecated|BUILD (SUCCEEDED|FAILED)" || true
       grep -q "BUILD SUCCEEDED" build.log
 
-      # 4. Проверка: в бинарнике должны быть обе архитектуры
-      APP=build/Release-iphoneos/MathClub.app
-      lipo -info "$APP/MathClub"
+      # 4. Ищем собранное приложение (Xcode 13 может положить его в разные места)
+      APP=""
+      for dir in "$PWD/build" "$PWD/MathClub/build" "$HOME/Library/Developer/Xcode/DerivedData"; do
+        [ -d "$dir" ] || continue
+        FOUND=$(find "$dir" -type d -name "MathClub.app" -path "*Release-iphoneos*" 2>/dev/null | head -1)
+        if [ -n "$FOUND" ]; then APP="$FOUND"; break; fi
+      done
+      if [ -z "$APP" ]; then
+        echo "MathClub.app не найден. Содержимое build:"
+        find "$PWD/build" -maxdepth 4 2>/dev/null | head -50
+        grep -E "error:|warning:" build.log | head -40
+        exit 1
+      fi
+      echo "Приложение: $APP"
+      ls -la "$APP" | head -30
+      EXE=$(/usr/libexec/PlistBuddy -c "Print :CFBundleExecutable" "$APP/Info.plist")
+      echo "Исполняемый файл: $EXE"
+      lipo -info "$APP/$EXE"
       /usr/libexec/PlistBuddy -c "Print :MinimumOSVersion" "$APP/Info.plist"
 
       # 5. Упаковка IPA
-      mkdir -p Payload
+      rm -rf Payload && mkdir -p Payload
       cp -R "$APP" Payload/
       zip -qry MathClub-armv7-arm64-iOS9.ipa Payload
       ls -lh MathClub-armv7-arm64-iOS9.ipa
