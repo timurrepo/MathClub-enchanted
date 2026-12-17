@@ -1,0 +1,56 @@
+# Praxis Legacy 0.1.1 (11) — armv7 + arm64, iOS 9.0+, Xcode 13.4.1
+version: praxis-legacy-{build}
+image: macos-monterey
+
+branches:
+  only:
+    - praxis-legacy
+
+skip_tags: true
+
+build_script:
+  - sh: |
+      set -euo pipefail
+      XCODE=$(ls -d /Applications/Xcode*13.4.1*.app 2>/dev/null | head -1)
+      if [ -z "$XCODE" ]; then echo "Xcode 13.4.1 не найден:"; ls -d /Applications/Xcode*; exit 1; fi
+      sudo xcode-select -s "$XCODE"
+      xcodebuild -version
+      xcodebuild -showsdks | grep iphoneos
+
+      xcodebuild \
+        -project Praxis/Praxis.xcodeproj \
+        -target Praxis \
+        -configuration Release \
+        -sdk iphoneos \
+        ARCHS="armv7 arm64" ONLY_ACTIVE_ARCH=NO \
+        SYMROOT="$PWD/build" \
+        CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
+        build | tee build.log | grep -E "error:|BUILD (SUCCEEDED|FAILED)" || true
+      grep -q "BUILD SUCCEEDED" build.log
+
+      APP=""
+      for dir in "$PWD/build" "$PWD/Praxis/build" "$HOME/Library/Developer/Xcode/DerivedData"; do
+        [ -d "$dir" ] || continue
+        FOUND=$(find "$dir" -type d -name "Praxis.app" -path "*Release-iphoneos*" 2>/dev/null | head -1)
+        if [ -n "$FOUND" ]; then APP="$FOUND"; break; fi
+      done
+      if [ -z "$APP" ]; then
+        echo "Praxis.app не найден"; find "$PWD/build" -maxdepth 4 2>/dev/null | head -50; exit 1
+      fi
+      EXE=$(/usr/libexec/PlistBuddy -c "Print :CFBundleExecutable" "$APP/Info.plist")
+      lipo -info "$APP/$EXE"
+      /usr/libexec/PlistBuddy -c "Print :MinimumOSVersion" "$APP/Info.plist"
+
+      rm -rf Payload && mkdir -p Payload
+      cp -R "$APP" Payload/
+      zip -qry Praxis-Legacy-Build11-armv7-arm64-iOS9.ipa Payload
+      ls -lh Praxis-Legacy-Build11-armv7-arm64-iOS9.ipa
+
+artifacts:
+  - path: Praxis-Legacy-Build11-armv7-arm64-iOS9.ipa
+    name: Praxis-Legacy-iOS9
+  - path: build.log
+    name: build-log
+
+test: off
+deploy: off

@@ -1,0 +1,194 @@
+[
+  {
+    "id": "feedback",
+    "titleEN": "Feedback essentials",
+    "titleRU": "Основы обратной связи",
+    "questions": [
+      {
+        "promptEN": "A report arrived two days late. How should you open the conversation?",
+        "promptRU": "Отчёт поступил на два дня позже срока. Как начать разговор?",
+        "optionsEN": [
+          "Ask why they are irresponsible.",
+          "Describe the deadline and the actual delivery date.",
+          "Ask them to promise it will never happen again.",
+          "Discuss their personality."
+        ],
+        "optionsRU": [
+          "Спросить, почему сотрудник безответственный.",
+          "Назвать срок и фактическую дату сдачи.",
+          "Попросить обещать, что это не повторится.",
+          "Обсудить характер сотрудника."
+        ],
+        "correct": 1,
+        "explanationEN": "Start with observable facts, not labels or promises.",
+        "explanationRU": "Начните с наблюдаемых фактов, а не ярлыков или обещаний."
+      },
+      {
+        "promptEN": "A colleague disagrees with your feedback. What is the best next step?",
+        "promptRU": "Коллега не согласен с обратной связью. Что лучше сделать?",
+        "optionsEN": [
+          "Ask what they saw and listen to their account.",
+          "Repeat the criticism more loudly.",
+          "End the meeting immediately.",
+          "Ask other colleagues to persuade them."
+        ],
+        "optionsRU": [
+          "Уточнить, что коллега наблюдал, и выслушать его.",
+          "Повторить критику громче.",
+          "Немедленно закончить встречу.",
+          "Попросить других коллег убедить его."
+        ],
+        "correct": 0,
+        "explanationEN": "Listening may reveal missing facts without abandoning your concern.",
+        "explanationRU": "Слушание помогает выявить недостающие факты, не отказываясь от обсуждения проблемы."
+      },
+      {
+        "promptEN": "Which agreement is easiest to follow up on?",
+        "promptRU": "Какую договорённость проще проверить?",
+        "optionsEN": [
+          "Be more professional.",
+          "Try harder next time.",
+          "Send the draft by Thursday at 15:00 and review it together Friday.",
+          "Improve communication soon."
+        ],
+        "optionsRU": [
+          "Быть профессиональнее.",
+          "Стараться сильнее.",
+          "Отправить черновик в четверг к 15:00 и вместе проверить в пятницу.",
+          "Скоро улучшить общение."
+        ],
+        "correct": 2,
+        "explanationEN": "A specific action, deadline and follow-up make the agreement measurable.",
+        "explanationRU": "Конкретное действие, срок и проверка делают договорённость измеримой."
+      }
+    ]
+  },
+  {
+    "id": "conflict",
+    "titleEN": "De-escalation",
+    "titleRU": "Деэскалация",
+    "questions": [
+      {
+        "promptEN": "A customer raises their voice. What should you do first if the situation is safe?",
+        "promptRU": "Клиент повышает голос. Что сделать сначала, если ситуация безопасна?",
+        "optionsEN": [
+          "Match their volume.",
+          "Offer an outcome you cannot guarantee.",
+          "Tell them they are overreacting.",
+          "Speak calmly and acknowledge their concern."
+        ],
+        "optionsRU": [
+          "Говорить так же громко.",
+          "Обещать результат, который нельзя гарантировать.",
+          "Сказать, что клиент преувеличивает.",
+          "Говорить спокойно и признать обеспокоенность."
+        ],
+        "correct": 3,
+        "explanationEN": "A calm acknowledgement can reduce tension without agreeing to an unreasonable demand.",
+        "explanationRU": "Спокойное признание обеспокоенности может снизить напряжение без согласия с необоснованным требованием."
+      },
+      {
+        "promptEN": "Two teams blame each other for a missed deadline. What is useful?",
+        "promptRU": "Две команды обвиняют друг друга в срыве срока. Что полезнее?",
+        "optionsEN": [
+          "Identify the handover facts and agree on shared priorities.",
+          "Decide which team is more loyal.",
+          "Avoid the topic until the next project.",
+          "Ask everyone to send complaints separately."
+        ],
+        "optionsRU": [
+          "Уточнить факты передачи работы и общие приоритеты.",
+          "Решить, какая команда лояльнее.",
+          "Избегать темы до следующего проекта.",
+          "Попросить всех отдельно прислать жалобы."
+        ],
+        "correct": 0,
+        "explanationEN": "Shared facts and priorities turn blame into a solvable coordination problem.",
+        "explanationRU": "Общие факты и приоритеты переводят обвинения в решаемую проблему координации."
+      },
+      {
+        "promptEN": "Someone threatens physical harm during a confrontation. What takes priority?",
+        "promptRU": "Во время конфликта человек угрожает физическим насилием. Что важнее?",
+        "optionsEN": [
+          "Finish the feedback discussion.",
+          "Prove your point.",
+          "Follow safety procedures, create distance and seek help.",
+          "Record a detailed reflection first."
+        ],
+        "optionsRU": [
+          "Закончить обсуждение обратной связи.",
+          "Доказать свою правоту.",
+          "Следовать правилам безопасности, увеличить дистанцию и обратиться за помощью.",
+          "Сначала подробно описать ситуацию в дневнике."
+        ],
+        "correct": 2,
+        "explanationEN": "Safety comes before continuing the conversation. Follow local procedures.",
+        "explanationRU": "Безопасность важнее продолжения диалога. Следуйте установленным процедурам."
+      }
+    ]
+  },
+  {
+    "id": "leadership",
+    "titleEN": "Delegation & coaching",
+    "titleRU": "Делегирование и коучинг",
+    "questions": [
+      {
+        "promptEN": "You delegate an unfamiliar task. What should you clarify?",
+        "promptRU": "Вы поручаете сотруднику незнакомую задачу. Что уточнить?",
+        "optionsEN": [
+          "Only the deadline.",
+          "Expected result, authority, resources and check-in.",
+          "Every minor action they must take.",
+          "Nothing; initiative means no questions."
+        ],
+        "optionsRU": [
+          "Только срок.",
+          "Ожидаемый результат, полномочия, ресурсы и контрольную точку.",
+          "Каждое мелкое действие.",
+          "Ничего: инициатива исключает вопросы."
+        ],
+        "correct": 1,
+        "explanationEN": "Clear outcomes and boundaries support ownership without micromanagement.",
+        "explanationRU": "Понятные результаты и границы помогают брать ответственность без микроменеджмента."
+      },
+      {
+        "promptEN": "An employee made a mistake and understands the consequence. Which coaching question is useful?",
+        "promptRU": "Сотрудник допустил ошибку и понимает последствия. Какой вопрос полезнее?",
+        "optionsEN": [
+          "Who should be blamed?",
+          "Why are you always like this?",
+          "What would you try differently next time?",
+          "Can you guarantee perfection?"
+        ],
+        "optionsRU": [
+          "Кто виноват?",
+          "Почему ты всегда так поступаешь?",
+          "Что ты попробуешь сделать иначе в следующий раз?",
+          "Можешь гарантировать идеальный результат?"
+        ],
+        "correct": 2,
+        "explanationEN": "A forward-looking question encourages reflection and an actionable alternative.",
+        "explanationRU": "Вопрос о будущем помогает осмыслить опыт и найти конкретную альтернативу."
+      },
+      {
+        "promptEN": "A senior leader asks for a brief status update. How should you structure it?",
+        "promptRU": "Руководитель просит краткий отчёт о статусе. Как его построить?",
+        "optionsEN": [
+          "State the outcome, main risk and decision needed.",
+          "Start with all historical background.",
+          "List every task chronologically.",
+          "Omit risks until the project ends."
+        ],
+        "optionsRU": [
+          "Назвать результат, главный риск и необходимое решение.",
+          "Начать со всей истории проекта.",
+          "Перечислить все задачи по порядку.",
+          "Не упоминать риски до конца проекта."
+        ],
+        "correct": 0,
+        "explanationEN": "A decision-oriented update helps the listener act without unnecessary detail.",
+        "explanationRU": "Отчёт, ориентированный на решение, помогает действовать без лишних подробностей."
+      }
+    ]
+  }
+]

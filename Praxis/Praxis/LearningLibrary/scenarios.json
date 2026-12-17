@@ -1,0 +1,332 @@
+[
+  {
+    "titleEN": "Employee underperformance",
+    "titleRU": "Низкая результативность сотрудника",
+    "briefEN": "Two reports were late this week. Explore the causes and agree on a measurable next step.",
+    "briefRU": "Два отчёта сданы поздно. Выясни причины и согласуй измеримый следующий шаг.",
+    "openerEN": "I thought my work was going well.",
+    "openerRU": "Я думал, что хорошо справляюсь.",
+    "repliesEN": [
+      "Which report was a problem?",
+      "I was also covering for a colleague.",
+      "How should I prioritise these requests?",
+      "Could we agree on an earlier check-in?",
+      "I can flag competing deadlines next time."
+    ],
+    "repliesRU": [
+      "Какой отчёт был проблемой?",
+      "Я ещё подменял коллегу.",
+      "Как расставлять приоритеты?",
+      "Можем договориться о ранней проверке?",
+      "В следующий раз сообщу о конфликте сроков."
+    ]
+  },
+  {
+    "titleEN": "Resistance to feedback",
+    "titleRU": "Сопротивление обратной связи",
+    "briefEN": "A team member disputes a customer complaint. Listen, separate facts from interpretations and find common ground.",
+    "briefRU": "Сотрудник оспаривает жалобу клиента. Отдели факты от интерпретаций и найди общее решение.",
+    "openerEN": "I don’t think that feedback is fair.",
+    "openerRU": "Я не считаю эту обратную связь справедливой.",
+    "repliesEN": [
+      "Were you there when it happened?",
+      "The customer was already upset.",
+      "What exactly could I have said differently?",
+      "Can we review the incident together?",
+      "I will try that approach next time."
+    ],
+    "repliesRU": [
+      "Ты присутствовал при этом?",
+      "Клиент уже был недоволен.",
+      "Что именно можно было сказать иначе?",
+      "Можем вместе разобрать ситуацию?",
+      "Попробую этот подход в следующий раз."
+    ]
+  },
+  {
+    "titleEN": "Repeated lateness",
+    "titleRU": "Систематические опоздания",
+    "briefEN": "A colleague arrived late to three handovers. Address the effect on the team without making assumptions.",
+    "briefRU": "Коллега трижды опоздал на передачу смены. Обсуди последствия для команды без предположений.",
+    "openerEN": "Traffic has been terrible lately.",
+    "openerRU": "В последнее время ужасные пробки.",
+    "repliesEN": [
+      "It was only a few minutes.",
+      "I understand the team had to wait.",
+      "Would arriving ten minutes earlier help?",
+      "What should I do if I am delayed?",
+      "Let’s review my arrival times next week."
+    ],
+    "repliesRU": [
+      "Это было всего несколько минут.",
+      "Понимаю, что команда ждала.",
+      "Поможет, если выходить на десять минут раньше?",
+      "Что делать, если задерживаюсь?",
+      "Проверим время прихода на следующей неделе."
+    ]
+  },
+  {
+    "titleEN": "Escalating customer conflict",
+    "titleRU": "Эскалация конфликта с клиентом",
+    "briefEN": "A customer is angry about an unexpected delay. Acknowledge the impact and offer realistic options without promising an outcome.",
+    "briefRU": "Клиент сердится из-за задержки. Признай неудобство и предложи реальные варианты без необоснованных обещаний.",
+    "openerEN": "Nobody has told me what is happening!",
+    "openerRU": "Мне никто не сказал, что происходит!",
+    "repliesEN": [
+      "I have been waiting for an hour.",
+      "When will you actually have an update?",
+      "What options do I have right now?",
+      "I need someone to take responsibility.",
+      "All right, please tell me when you know more."
+    ],
+    "repliesRU": [
+      "Я жду уже час.",
+      "Когда появится новая информация?",
+      "Какие варианты есть прямо сейчас?",
+      "Мне нужно, чтобы кто-то взял ответственность.",
+      "Хорошо, сообщи, когда узнаешь больше."
+    ]
+  },
+  {
+    "titleEN": "Delegation and ownership",
+    "titleRU": "Делегирование и ответственность",
+    "briefEN": "A capable employee is unsure who owns a new project. Clarify outcomes, authority and checkpoints.",
+    "briefRU": "Сотрудник не понимает, за что отвечает в новом проекте. Согласуй результат, полномочия и контрольные точки.",
+    "openerEN": "I can do it, but I am not sure what you expect.",
+    "openerRU": "Могу сделать, но не понимаю ожиданий.",
+    "repliesEN": [
+      "What does the finished work look like?",
+      "Can I make decisions without approval?",
+      "I may need support from another team.",
+      "When should I check in with you?",
+      "I will send a short plan tomorrow."
+    ],
+    "repliesRU": [
+      "Как должен выглядеть результат?",
+      "Могу принимать решения самостоятельно?",
+      "Может понадобиться помощь другой команды.",
+      "Когда сверяться с тобой?",
+      "Завтра отправлю короткий план."
+    ]
+  },
+  {
+    "titleEN": "Coaching after a mistake",
+    "titleRU": "Коучинг после ошибки",
+    "briefEN": "A colleague made an avoidable error and is discouraged. Help them reflect and identify a prevention step.",
+    "briefRU": "Коллега допустил ошибку и расстроен. Помоги проанализировать ситуацию и выбрать шаг профилактики.",
+    "openerEN": "I know I made a mistake. I feel terrible.",
+    "openerRU": "Я знаю, что ошибся. Очень неприятно.",
+    "repliesEN": [
+      "I was trying to finish quickly.",
+      "I skipped the last review.",
+      "I could build a checklist.",
+      "Could someone review my first attempt?",
+      "I will test the checklist this week."
+    ],
+    "repliesRU": [
+      "Я пытался закончить быстрее.",
+      "Пропустил финальную проверку.",
+      "Можно составить чек-лист.",
+      "Кто-нибудь сможет проверить первую попытку?",
+      "Протестирую чек-лист на этой неделе."
+    ]
+  },
+  {
+    "titleEN": "Executive briefing",
+    "titleRU": "Брифинг для руководства",
+    "briefEN": "A senior leader asks why a training initiative matters. Give a concise recommendation, evidence and a decision request.",
+    "briefRU": "Руководитель спрашивает, зачем нужна программа обучения. Дай краткую рекомендацию, данные и запрос на решение.",
+    "openerEN": "We have two minutes. What decision do you need?",
+    "openerRU": "У нас две минуты. Какое решение нужно?",
+    "repliesEN": [
+      "What business problem does this address?",
+      "How will you measure the impact?",
+      "What would a smaller pilot cost?",
+      "What risk are we accepting?",
+      "Send me the decision and next steps."
+    ],
+    "repliesRU": [
+      "Какую бизнес-проблему решаем?",
+      "Как измерим эффект?",
+      "Сколько будет стоить небольшой пилот?",
+      "Какой риск принимаем?",
+      "Отправь решение и следующие шаги."
+    ]
+  },
+  {
+    "titleEN": "Cross-team disagreement",
+    "titleRU": "Разногласие между командами",
+    "briefEN": "Two teams disagree on priorities. Explore each constraint and propose a joint decision.",
+    "briefRU": "Две команды не согласны по приоритетам. Выясни ограничения и предложи совместное решение.",
+    "openerEN": "Your deadline is not our top priority.",
+    "openerRU": "Ваш срок для нас не главный приоритет.",
+    "repliesEN": [
+      "We have another release this week.",
+      "Which part is genuinely urgent?",
+      "Could we split the work?",
+      "Who can approve a new timeline?",
+      "Let’s document the agreed priorities."
+    ],
+    "repliesRU": [
+      "На этой неделе у нас другой релиз.",
+      "Какая часть действительно срочная?",
+      "Можем разделить работу?",
+      "Кто может утвердить новый срок?",
+      "Зафиксируем согласованные приоритеты."
+    ]
+  },
+  {
+    "titleEN": "Speaking up about safety",
+    "titleRU": "Сообщение о риске безопасности",
+    "briefEN": "A colleague is unsure whether to report a potential hazard. Invite factual reporting using the organisation’s established process.",
+    "briefRU": "Коллега сомневается, сообщать ли о потенциальной опасности. Поддержи сообщение о фактах по установленной процедуре организации.",
+    "openerEN": "I’m not sure this is worth reporting.",
+    "openerRU": "Не уверен, что об этом стоит сообщать.",
+    "repliesEN": [
+      "Nothing actually happened.",
+      "What facts should I include?",
+      "I do not want to blame anyone.",
+      "Can we check the reporting procedure?",
+      "I will document what I observed."
+    ],
+    "repliesRU": [
+      "Ничего ведь не произошло.",
+      "Какие факты указать?",
+      "Не хочу никого обвинять.",
+      "Можем проверить процедуру?",
+      "Зафиксирую то, что наблюдал."
+    ]
+  },
+  {
+    "titleEN": "Feedback to a high performer",
+    "titleRU": "Обратная связь сильному сотруднику",
+    "briefEN": "A high performer delivers excellent results but interrupts colleagues in meetings. Preserve recognition while discussing one concrete behavior.",
+    "briefRU": "Сильный сотрудник показывает отличный результат, но перебивает коллег на встречах. Признайте вклад и обсудите конкретное поведение.",
+    "openerEN": "I thought we were happy with my results.",
+    "openerRU": "Я думал, что вы довольны моими результатами.",
+    "repliesEN": [
+      "Can you tell me which meeting you mean?",
+      "I was trying to keep the meeting moving.",
+      "I didn’t realize the others felt excluded.",
+      "What would a better contribution look like?",
+      "Let’s try a different approach at the next meeting."
+    ],
+    "repliesRU": [
+      "О какой встрече речь?",
+      "Я пытался ускорить обсуждение.",
+      "Я не замечал, что остальные чувствуют себя исключёнными.",
+      "Как лучше участвовать в обсуждении?",
+      "Давайте попробуем другой подход на следующей встрече."
+    ]
+  },
+  {
+    "titleEN": "Receiving difficult feedback",
+    "titleRU": "Получение сложной обратной связи",
+    "briefEN": "Your manager says your project updates are hard to follow. Ask for an example and agree on a testable improvement.",
+    "briefRU": "Руководитель говорит, что ваши отчёты по проекту трудно понять. Уточните пример и согласуйте проверяемое улучшение.",
+    "openerEN": "Your updates have been hard to follow recently.",
+    "openerRU": "Последние отчёты было трудно понять.",
+    "repliesEN": [
+      "Last Friday I could not tell which decision was needed.",
+      "The detail was useful, but I needed the conclusion first.",
+      "How would you change the next update?",
+      "Can we test the format on Monday?",
+      "Good, let’s review the result after the meeting."
+    ],
+    "repliesRU": [
+      "В прошлую пятницу было непонятно, какое решение нужно принять.",
+      "Детали были полезны, но сначала нужен вывод.",
+      "Как вы измените следующий отчёт?",
+      "Можем попробовать этот формат в понедельник?",
+      "Хорошо, обсудим результат после встречи."
+    ]
+  },
+  {
+    "titleEN": "Boundary with a demanding client",
+    "titleRU": "Границы в общении с клиентом",
+    "briefEN": "A client asks for a service you cannot authorize. Acknowledge their concern, explain your limits and offer a realistic option.",
+    "briefRU": "Клиент просит услугу, которую вы не вправе согласовать. Признайте его обеспокоенность, объясните границы полномочий и предложите реальный вариант.",
+    "openerEN": "I need you to make an exception right now.",
+    "openerRU": "Мне нужно, чтобы вы сделали исключение прямо сейчас.",
+    "repliesEN": [
+      "Why can’t you just approve it?",
+      "This delay is a problem for me.",
+      "What alternatives can you actually offer?",
+      "Who can confirm that option?",
+      "When can I expect an update?"
+    ],
+    "repliesRU": [
+      "Почему вы не можете просто согласовать это?",
+      "Эта задержка создаёт мне проблему.",
+      "Что вы действительно можете предложить?",
+      "Кто может подтвердить этот вариант?",
+      "Когда ждать обновления?"
+    ]
+  },
+  {
+    "titleEN": "Disagreement about workload",
+    "titleRU": "Разногласие о нагрузке",
+    "briefEN": "Two urgent requests have collided. Discuss priorities with a frustrated colleague and avoid promises you cannot keep.",
+    "briefRU": "Две срочные задачи совпали по срокам. Обсудите приоритеты с недовольным коллегой и избегайте невыполнимых обещаний.",
+    "openerEN": "I can’t take on another task this week.",
+    "openerRU": "Я не могу взять ещё одну задачу на этой неделе.",
+    "repliesEN": [
+      "I already have two commitments due Thursday.",
+      "Which request has the biggest consequence if it slips?",
+      "Can we involve the project owner?",
+      "I could do the first part if someone handles the rest.",
+      "Please confirm the revised priorities in writing."
+    ],
+    "repliesRU": [
+      "У меня уже две задачи со сроком в четверг.",
+      "У какой задачи самые серьёзные последствия при задержке?",
+      "Можем привлечь владельца проекта?",
+      "Я могу выполнить первую часть, если кто-то возьмёт остальное.",
+      "Пожалуйста, подтвердите новые приоритеты письменно."
+    ]
+  },
+  {
+    "titleEN": "Setting expectations",
+    "titleRU": "Согласование ожиданий",
+    "briefEN": "A new team member is unsure what a good outcome looks like. Agree on the deliverable, authority and check-in.",
+    "briefRU": "Новый сотрудник не понимает критерии хорошего результата. Согласуйте результат, полномочия и контрольную точку.",
+    "openerEN": "I’m not sure how much detail you expect.",
+    "openerRU": "Я не уверен, насколько подробным должен быть результат.",
+    "repliesEN": [
+      "Who will use this deliverable?",
+      "Can I make decisions about the format myself?",
+      "What would you consider a good first draft?",
+      "Could we check the draft before the deadline?",
+      "I’ll summarize our agreement in a message."
+    ],
+    "repliesRU": [
+      "Кто будет использовать результат?",
+      "Могу ли я сам определить формат?",
+      "Как выглядит хороший первый черновик?",
+      "Можем проверить черновик до срока сдачи?",
+      "Я кратко зафиксирую договорённость в сообщении."
+    ]
+  },
+  {
+    "titleEN": "Development conversation",
+    "titleRU": "Разговор о развитии",
+    "briefEN": "A team member wants a promotion but has not yet demonstrated the required skills. Discuss evidence, a stretch assignment and follow-up.",
+    "briefRU": "Сотрудник хочет повышения, но ещё не продемонстрировал необходимые навыки. Обсудите факты, развивающую задачу и контрольную встречу.",
+    "openerEN": "I’ve been waiting a long time for a promotion.",
+    "openerRU": "Я давно жду повышения.",
+    "repliesEN": [
+      "Which skills do I need to demonstrate?",
+      "I’ve already led several small projects.",
+      "What assignment would give me a chance to show readiness?",
+      "How will we review my progress?",
+      "Can we agree on a date for that conversation?"
+    ],
+    "repliesRU": [
+      "Какие навыки мне нужно продемонстрировать?",
+      "Я уже руководил несколькими небольшими проектами.",
+      "Какая задача позволит показать готовность?",
+      "Как мы оценим мой прогресс?",
+      "Можем согласовать дату такого разговора?"
+    ]
+  }
+]
