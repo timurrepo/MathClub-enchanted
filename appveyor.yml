@@ -19,6 +19,12 @@ build_script:
       xcodebuild -showsdks | grep iphoneos
 
       # 2. Веб-часть -> ES5 + полифилы, чтобы работала в WebKit iOS 9–10
+      if ! command -v npm >/dev/null 2>&1; then
+        export NVM_DIR="$HOME/.nvm"
+        [ -s "$NVM_DIR/nvm.sh" ] && . "$NVM_DIR/nvm.sh"
+        nvm use node >/dev/null 2>&1 || nvm install --lts
+      fi
+      node --version
       bash tools/legacy/prepare_web.sh
 
       # 3. Сборка без подписи сразу под armv7 и arm64
