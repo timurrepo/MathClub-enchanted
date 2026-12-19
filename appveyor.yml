@@ -25,7 +25,7 @@ build_script:
         ARCHS="armv7 arm64" ONLY_ACTIVE_ARCH=NO \
         SYMROOT="$PWD/build" \
         CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
-        build | tee build.log | grep -E "error:|BUILD (SUCCEEDED|FAILED)" || true
+        build | tee build.log | grep -E "error:|Undefined symbols|referenced from|ld: |BUILD (SUCCEEDED|FAILED)" || true
       grep -q "BUILD SUCCEEDED" build.log
 
       APP=""
