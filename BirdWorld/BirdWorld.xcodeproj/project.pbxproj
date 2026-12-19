@@ -1,0 +1,25 @@
+// !$*UTF8*$!
+{ archiveVersion = 1; classes = {}; objectVersion = 54; objects = {
+000000000000000000000015 = { isa = PBXFileReference; lastKnownFileType = folder; path = Audio; sourceTree = "<group>"; };
+000000000000000000000016 = { isa = PBXBuildFile; fileRef = 000000000000000000000015; };
+000000000000000000000005 = { isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+000000000000000000000006 = { isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+000000000000000000000007 = { isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
+000000000000000000000008 = { isa = PBXFileReference; explicitFileType = wrapper.application; path = BirdWorld.app; sourceTree = BUILT_PRODUCTS_DIR; };
+000000000000000000000009 = { isa = PBXBuildFile; fileRef = 000000000000000000000005; };
+00000000000000000000000A = { isa = PBXBuildFile; fileRef = 000000000000000000000007; };
+000000000000000000000002 = { isa = PBXGroup; children = (000000000000000000000003,000000000000000000000004,);  sourceTree = "<group>"; };
+000000000000000000000003 = { isa = PBXGroup; children = (000000000000000000000005,000000000000000000000006,000000000000000000000007,000000000000000000000015,); path = BirdWorld; sourceTree = "<group>"; };
+000000000000000000000004 = { isa = PBXGroup; children = (000000000000000000000008,); name = Products; sourceTree = "<group>"; };
+00000000000000000000000B = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (000000000000000000000009,); runOnlyForDeploymentPostprocessing = 0; };
+00000000000000000000000C = { isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (00000000000000000000000A,000000000000000000000016,); runOnlyForDeploymentPostprocessing = 0; };
+00000000000000000000000D = { isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+00000000000000000000000F = { isa = XCBuildConfiguration; buildSettings = { CLANG_ENABLE_OBJC_ARC = YES; IPHONEOS_DEPLOYMENT_TARGET = 9.0; SDKROOT = iphoneos; }; name = Debug; };
+000000000000000000000010 = { isa = XCBuildConfiguration; buildSettings = { CLANG_ENABLE_OBJC_ARC = YES; IPHONEOS_DEPLOYMENT_TARGET = 9.0; SDKROOT = iphoneos; }; name = Release; };
+000000000000000000000011 = { isa = XCBuildConfiguration; buildSettings = { CLANG_ENABLE_OBJC_ARC = YES; IPHONEOS_DEPLOYMENT_TARGET = 9.0; SDKROOT = iphoneos; PRODUCT_NAME = BirdWorld; PRODUCT_BUNDLE_IDENTIFIER = com.birdworld.game; INFOPLIST_FILE = BirdWorld/Info.plist; TARGETED_DEVICE_FAMILY = "1,2"; "ARCHS[sdk=iphoneos*]" = "armv7 arm64"; ONLY_ACTIVE_ARCH = NO; ENABLE_BITCODE = NO; VALID_ARCHS = "armv7 arm64"; CODE_SIGN_STYLE = Automatic; OTHER_LDFLAGS = ("-framework", UIKit, "-framework", SceneKit, "-framework", AVFoundation, "-weak_framework", Metal, "-framework", QuartzCore, "-framework", CoreGraphics, "-framework", Foundation); CLANG_ENABLE_MODULES = YES; CLANG_MODULES_AUTOLINK = YES; }; name = Debug; };
+000000000000000000000012 = { isa = XCBuildConfiguration; buildSettings = { CLANG_ENABLE_OBJC_ARC = YES; IPHONEOS_DEPLOYMENT_TARGET = 9.0; SDKROOT = iphoneos; PRODUCT_NAME = BirdWorld; PRODUCT_BUNDLE_IDENTIFIER = com.birdworld.game; INFOPLIST_FILE = BirdWorld/Info.plist; TARGETED_DEVICE_FAMILY = "1,2"; "ARCHS[sdk=iphoneos*]" = "armv7 arm64"; ONLY_ACTIVE_ARCH = NO; ENABLE_BITCODE = NO; VALID_ARCHS = "armv7 arm64"; CODE_SIGN_STYLE = Automatic; OTHER_LDFLAGS = ("-framework", UIKit, "-framework", SceneKit, "-framework", AVFoundation, "-weak_framework", Metal, "-framework", QuartzCore, "-framework", CoreGraphics, "-framework", Foundation); CLANG_ENABLE_MODULES = YES; CLANG_MODULES_AUTOLINK = YES; }; name = Release; };
+000000000000000000000013 = { isa = XCConfigurationList; buildConfigurations = (00000000000000000000000F,000000000000000000000010,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+000000000000000000000014 = { isa = XCConfigurationList; buildConfigurations = (000000000000000000000011,000000000000000000000012,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+00000000000000000000000E = { isa = PBXNativeTarget; buildConfigurationList = 000000000000000000000014; buildPhases = (00000000000000000000000B,00000000000000000000000D,00000000000000000000000C,); buildRules = (); dependencies = (); name = BirdWorld; productName = BirdWorld; productReference = 000000000000000000000008; productType = "com.apple.product-type.application"; };
+000000000000000000000001 = { isa = PBXProject; buildConfigurationList = 000000000000000000000013; compatibilityVersion = "Xcode 12.0"; developmentRegion = en; knownRegions = (en, Base); mainGroup = 000000000000000000000002; productRefGroup = 000000000000000000000004; projectDirPath = ""; projectRoot = ""; targets = (00000000000000000000000E,); };
+}; rootObject = 000000000000000000000001; }
