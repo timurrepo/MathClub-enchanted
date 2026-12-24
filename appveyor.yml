@@ -31,7 +31,7 @@ build_script:
       fi
       test -d "$APP"
       EXE=$(/usr/libexec/PlistBuddy -c 'Print :CFBundleExecutable' "$APP/Info.plist")
-      lipo -verify_arch armv7 arm64 "$APP/$EXE"
+      lipo "$APP/$EXE" -verify_arch armv7 arm64
       lipo -info "$APP/$EXE"
       /usr/libexec/PlistBuddy -c 'Print :MinimumOSVersion' "$APP/Info.plist"
       mkdir -p Payload
