@@ -1,9 +1,9 @@
 # This configuration is optional and assumes an AppVeyor macOS runner with Xcode 13.4.1.
-version: birdworld-54-lan-{build}
+version: birdworld-60-{build}
 image: macos-monterey
 branches:
   only:
-    - birdworld-54-lan
+    - birdworld-60
 skip_tags: true
 build_script:
   - sh: |
@@ -34,12 +34,17 @@ build_script:
       lipo "$APP/$EXE" -verify_arch armv7 arm64
       lipo -info "$APP/$EXE"
       /usr/libexec/PlistBuddy -c 'Print :MinimumOSVersion' "$APP/Info.plist"
+      for name in world detail water feather coat bark foliage granite; do
+        test -s "$APP/Audio/Art/nature_${name}.png"
+        test -s "$APP/Audio/Art/nature_${name}_low.png"
+      done
+      test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$APP/Info.plist")" = "6.0"
       mkdir -p Payload
       cp -R "$APP" Payload/
-      zip -qry BirdWorld-5.4-LAN-iOS9-armv7-arm64.ipa Payload
+      zip -qry BirdWorld-6.0-Nature-iOS9-armv7-arm64.ipa Payload
 artifacts:
-  - path: BirdWorld-5.4-LAN-iOS9-armv7-arm64.ipa
-    name: BirdWorld-5.4-LAN
+  - path: BirdWorld-6.0-Nature-iOS9-armv7-arm64.ipa
+    name: BirdWorld-6.0-Nature
   - path: build.log
     name: build-log
 test: off
