@@ -9,6 +9,7 @@ build_script:
   - sh: |
       set -euo pipefail
       unzip -oq BirdWorld-6.1-source-delta.zip
+      sed -i '' 's/version="3.0" targetRuntime/version="3.0" toolsVersion="19529" targetRuntime/' BirdWorld/BirdWorld/LaunchScreen.storyboard
       XCODE="$(find /Applications -maxdepth 1 -name 'Xcode*13.4.1*.app' -print -quit)"
       if [ -z "$XCODE" ]; then echo 'Required Xcode 13.4.1 is unavailable'; exit 1; fi
       export DEVELOPER_DIR="$XCODE/Contents/Developer"
