@@ -1,15 +1,14 @@
 # This configuration is optional and assumes an AppVeyor macOS runner with Xcode 13.4.1.
-version: birdworld-61-{build}
+version: birdworld-62-{build}
 image: macos-monterey
 branches:
   only:
-    - birdworld-61
+    - birdworld-62
 skip_tags: true
 build_script:
   - sh: |
       set -euo pipefail
-      unzip -oq BirdWorld-6.1-source-delta.zip
-      sed -i '' 's/version="3.0" targetRuntime/version="3.0" toolsVersion="19529" targetRuntime/' BirdWorld/BirdWorld/LaunchScreen.storyboard
+      unzip -oq BirdWorld-6.2-source-delta.zip
       XCODE="$(find /Applications -maxdepth 1 -name 'Xcode*13.4.1*.app' -print -quit)"
       if [ -z "$XCODE" ]; then echo 'Required Xcode 13.4.1 is unavailable'; exit 1; fi
       export DEVELOPER_DIR="$XCODE/Contents/Developer"
@@ -42,17 +41,17 @@ build_script:
         test -s "$APP/Audio/Art/nature_${name}.png"
         test -s "$APP/Audio/Art/nature_${name}_low.png"
       done
-      test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$APP/Info.plist")" = "6.1"
-      for name in photo_grass photo_forest photo_sand photo_rock photo_bark photo_grass_normal photo_sand_normal photo_sky splash_valley splash_desert splash_space; do
+      test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$APP/Info.plist")" = "6.2"
+      for name in photo_grass photo_forest photo_sand photo_rock photo_bark photo_grass_normal photo_sand_normal photo_sky photo_snow photo_savanna photo_meadow photo_leaves photo_snow_normal photo_rock_normal splash_valley splash_desert splash_space; do
         test -s "$APP/Audio/Art/${name}.jpg"
         test -s "$APP/Audio/Art/${name}_low.jpg"
       done
       mkdir -p Payload
       cp -R "$APP" Payload/
-      zip -qry BirdWorld-6.1-Universe-iOS9-armv7-arm64.ipa Payload
+      zip -qry BirdWorld-6.2-PhotoTerrain-iOS9-armv7-arm64.ipa Payload
 artifacts:
-  - path: BirdWorld-6.1-Universe-iOS9-armv7-arm64.ipa
-    name: BirdWorld-6.1-Universe
+  - path: BirdWorld-6.2-PhotoTerrain-iOS9-armv7-arm64.ipa
+    name: BirdWorld-6.2-PhotoTerrain
   - path: build.log
     name: build-log
 test: off
